@@ -158,6 +158,7 @@
 
     GROUP_META.forEach((g) => {
       const members = data.countries.filter((c) => c.status === g.status);
+      if (members.length === 0) return;
       const details = document.createElement("details");
       details.className = "country-group";
       details.id = "country-group-" + g.id;
@@ -367,9 +368,9 @@
         extArrow() +
         "</a>";
     }
-    if (c.status === "opposed") {
+    if (c.iso === "FR") {
       extra +=
-        '<a class="text-link" href="#faq-opposed">Why France said no</a>';
+        '<a class="text-link" href="#faq-opposed">France’s 4 December voting intention</a>';
     }
     if (c.iso === "SE") {
       extra +=
@@ -462,6 +463,15 @@
         " will vote at TCMV.</p>"
       );
     }
+    if (mode === "recognise" && c.iso === "FR") {
+      return (
+        "<p>I welcome " +
+        mark("minister Tabarot’s statement of 4 December 2026 that France will vote in favour of authorising Tesla Assisted Driving at the 15 December TCMV meeting") +
+        ", and that Tesla could deploy the system in France only if that vote is favourable. That is a stated intention, not a vote, and not national recognition.</p>" +
+        "<p>I ask you to hold that voting line at TCMV if a vote is held. A qualified majority needs 15 Member States and 65% of the EU population. The Commission’s draft agenda for 15 December 2026 lists Tesla Assisted Driving for further examination, with possible vote. A vote is possible, not guaranteed, and the agenda is a draft. I am not asking France to recognise the Dutch file nationally ahead of the EU authorisation.</p>" +
+        "<p>Please confirm that France will vote yes at TCMV if a vote is held.</p>"
+      );
+    }
     if (mode === "recognise") {
       return (
         "<p>I ask you to do two things. First, accept the Dutch provisional approval for use in " +
@@ -473,16 +483,8 @@
       );
     }
     if (mode === "opposed") {
-      let extra = "";
-      if (c.iso === "FR") {
-        extra =
-          "<p>" +
-          mark("Minister Tabarot declined national recognition of the current product on 22 July 2026.") +
-          " I ask you to revisit that position, or at least to support a Commission act that would let a supervised, Level 2 system operate under clear EU conditions.</p>";
-      }
       return (
         "<p>I am not asking you to recognise the current product as it stands. I ask you to take a <strong>public position</strong> on the Commission’s draft agenda for 15 December 2026, which lists Tesla Assisted Driving for further examination, with possible vote — a vote is possible, not guaranteed, and the agenda is a draft; a qualified majority needs 15 Member States and 65% of the EU population — and to say what would turn a no into a yes.</p>" +
-        extra +
         "<p>Please tell me how " +
         mark(c.name) +
         " will vote at TCMV.</p>"
