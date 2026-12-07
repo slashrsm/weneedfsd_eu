@@ -413,7 +413,7 @@
   function sharedClosing(c) {
     return (
       "<p>These approvals are provisional. If the Commission refuses authorisation, they can be unwound six months later. Delay alone does not revoke them. That is why a clear yes at TCMV matters now, not after a later rewrite of UN Regulation No. 171.</p>" +
-      "<p>RDW tested the system itself for more than 3,000 hours before issuing the file. Tesla has since published company figures of 4.1× fewer crashes across 100 million kilometres on public EU roads (1 September 2026). Those are Tesla’s numbers, not an independent audit. I am not asking you to take marketing slides on trust. I am asking you to finish the review and say in public what " +
+      "<p>RDW tested the system itself for more than 3,000 hours before issuing the file. Tesla’s latest company figure, posted on 4 December 2026, says the system has been over 3× safer than manual driving across 226 million kilometres in 12 EU countries. The infographic says 3× fewer collisions. Earlier company figures were 5.2× in July and 4.1× across 100 million kilometres on 1 September 2026. The multiple has fallen as the kilometres grew. Those are Tesla’s numbers, not an independent audit. I am not asking you to take marketing slides on trust. I am asking you to finish the review and say in public what " +
       mark(c.name) +
       " will do.</p>" +
       "<p>Yours sincerely,<br>" +
