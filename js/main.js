@@ -372,6 +372,10 @@
       extra +=
         '<a class="text-link" href="#faq-opposed">France’s 4 December voting intention</a>';
     }
+    if (c.iso === "DE") {
+      extra +=
+        '<a class="text-link" href="#faq-opposed">Germany’s 9 December statement</a>';
+    }
     if (c.iso === "SE") {
       extra +=
         '<a class="text-link" href="#faq-opposed">Speed-offset and Sweden’s written answer</a>';
