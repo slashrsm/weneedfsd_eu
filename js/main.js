@@ -409,14 +409,14 @@
       "<p>Dear Minister / Director,</p>" +
       "<p>I am a resident of " +
       mark(c.name) +
-      " writing about Tesla Full Self-Driving (Supervised). It is a SAE Level 2 driver-assistance system. The driver remains legally responsible.</p>" +
+      " writing about Tesla Assisted Driving (formerly FSD (Supervised)). It is a SAE Level 2 driver-assistance system. The driver remains legally responsible.</p>" +
       "<p>On 10 April 2026 the Dutch RDW granted a <strong>provisional</strong> EU type-approval under Article 39 of Regulation (EU) 2018/858. Lithuania, Estonia, Denmark, Belgium, Slovenia, Czechia, Croatia, Slovakia, Latvia, Finland and Italy have since accepted that approval on their own territory under Article 39(5). The Dutch certificate is <strong>not</strong> an EU-wide approval. Other Member States may accept it. They are not obliged to.</p>"
     );
   }
 
   function sharedClosing(c) {
     return (
-      "<p>These approvals are provisional. If the Commission refuses authorisation, they can be unwound six months later. Delay alone does not revoke them. That is why a clear yes at TCMV matters now, not after a later rewrite of UN Regulation No. 171.</p>" +
+      "<p>These approvals are provisional. If the Commission refuses authorisation, they can be unwound six months later. Delay alone does not revoke them. The committee vote is not the Commission adopting the decision. Adoption is still open, which is why a public line from the ministry still matters. It does not depend on a later rewrite of UN Regulation No. 171.</p>" +
       "<p>RDW tested the system itself for more than 3,000 hours before issuing the file. Tesla’s latest company figure, posted on 4 December 2026, says the system has been over 3× safer than manual driving across 226 million kilometres in 12 EU countries. The infographic says 3× fewer collisions. Earlier company figures were 5.2× in July and 4.1× across 100 million kilometres on 1 September 2026. The multiple has fallen as the kilometres grew. Those are Tesla’s numbers, not an independent audit. I am not asking you to take marketing slides on trust. I am asking you to finish the review and say in public what " +
       mark(c.name) +
       " will do.</p>" +
@@ -430,15 +430,21 @@
     );
   }
 
+  function committeeVoteFact() {
+    return "On 15 December 2026 the Technical Committee on Motor Vehicles voted on the draft Commission implementing decision authorising the Netherlands to grant EU type-approval for Tesla Assisted Driving. A European Commission spokesperson told Reuters that a qualified majority of member states voted in favour, and told AFP that a majority of member states approved the authorisation. Tesla Europe said rollout begins once the Commission publishes the approval. The Commission has not adopted or published the decision. The system is not approved EU-wide and is not in force. The vote breakdown is not public. National recognition remains twelve of 27 Member States.";
+  }
+
   function letterAsk(c, mode) {
     if (mode === "support") {
       return (
-        "<p>I ask you to instruct your representatives in the Technical Committee on Motor Vehicles to support Commission authorisation of the implementing act. A qualified majority needs 15 Member States and 65% of the EU population. The Commission’s draft agenda for 15 December 2026 lists Tesla Assisted Driving for further examination, with possible vote. A vote is possible, not guaranteed, and the agenda is a draft. " +
+        "<p>I ask you to support the Commission in adopting and publishing the decision. " +
+        committeeVoteFact() +
+        " " +
         mark(c.name) +
-        " has already accepted this file. I am not asking you to recognise it again. I am asking you to vote yes, so a Commission refusal does not start the six-month unwind of the approvals we already have.</p>" +
+        " has already accepted this file. I am not asking you to recognise it again.</p>" +
         "<p>Please tell me how " +
         mark(c.name) +
-        " will vote at TCMV.</p>"
+        " voted, if you can, and whether you support the Commission adopting the decision.</p>"
       );
     }
     if (mode === "recognise" && c.iso === "SE") {
@@ -446,52 +452,62 @@
         "<p>I understand " +
         mark("Trafikverket’s April letter recommended a TCMV no unless Speed Offset is removed.") +
         " Infrastrukturminister Carlson’s written answer of 1 September 2026 restates a union-wide ADAS ambition while still taking Trafikverket into account. That is not a locked yes. " +
-        "Transportstyrelsen’s page, updated 26 October 2026, allows limited tests with trained test drivers; consumer activation is not allowed before the EU vote; even after a yes, it says a broader Swedish launch is possible at the earliest in spring or summer 2027. That timing is Transportstyrelsen’s own estimate.</p>" +
-        "<p>I ask you to take a public TCMV line, and to say whether Sweden will recognise the Dutch file nationally if you can. A qualified majority needs 15 Member States and 65% of the EU population. The Commission’s draft agenda for 15 December 2026 lists Tesla Assisted Driving for further examination, with possible vote. A vote is possible, not guaranteed, and the agenda is a draft.</p>" +
+        "Transportstyrelsen’s page, updated 26 October 2026, allows limited tests with trained test drivers; it says consumer activation is not allowed before the member-state vote; even after a yes, it says a broader Swedish launch is possible at the earliest in spring or summer 2027. That timing is Transportstyrelsen’s own estimate. That page predates the 15 December meeting and is not a record of how Sweden voted.</p>" +
+        "<p>I ask you to say how Sweden voted, if you can, and whether Sweden will recognise the Dutch file nationally. " +
+        committeeVoteFact() +
+        "</p>" +
         "<p>Please tell me how " +
         mark(c.name) +
-        " will vote at TCMV, and whether you will recognise the Dutch file nationally if you can.</p>"
+        " voted, if you can, and whether you will recognise the Dutch file nationally.</p>"
       );
     }
     if (mode === "recognise" && (c.iso === "DE" || c.iso === "ES")) {
       const clause =
         c.iso === "DE"
-          ? "Germany has said the KBA is assessing the file"
+          ? "Germany has said the KBA is assessing the file, and Germany’s ballot on 15 December is not public"
           : "Spain has said it prefers coordination with the Commission rather than a unilateral copy of the Dutch approval";
       return (
-        "<p>I ask you to instruct your representatives in the Technical Committee on Motor Vehicles to support Commission authorisation of the implementing act. A qualified majority needs 15 Member States and 65% of the EU population. The Commission’s draft agenda for 15 December 2026 lists Tesla Assisted Driving for further examination, with possible vote. A vote is possible, not guaranteed, and the agenda is a draft. I understand " +
+        "<p>I ask you to support the Commission in adopting and publishing the decision, and to say how you voted if you can. " +
+        committeeVoteFact() +
+        " I understand " +
         mark(clause) +
-        ". I am not asking you to pretend a national Article 39(5) recognition is already your stated path. I am asking for a public yes at TCMV.</p>" +
+        ". I am not asking you to pretend a national Article 39(5) recognition is already your stated path.</p>" +
         "<p>Please tell me how " +
         mark(c.name) +
-        " will vote at TCMV.</p>"
+        " voted, if you can, and whether you support the Commission adopting the decision.</p>"
       );
     }
     if (mode === "recognise" && c.iso === "FR") {
       return (
         "<p>I welcome " +
-        mark("minister Tabarot’s statement of 4 December 2026 that France will vote in favour of authorising Tesla Assisted Driving at the 15 December TCMV meeting") +
-        ", and that Tesla could deploy the system in France only if that vote is favourable. That is a stated intention, not a vote, and not national recognition.</p>" +
-        "<p>I ask you to hold that voting line at TCMV if a vote is held. A qualified majority needs 15 Member States and 65% of the EU population. The Commission’s draft agenda for 15 December 2026 lists Tesla Assisted Driving for further examination, with possible vote. A vote is possible, not guaranteed, and the agenda is a draft. I am not asking France to recognise the Dutch file nationally ahead of the EU authorisation.</p>" +
-        "<p>Please confirm that France will vote yes at TCMV if a vote is held.</p>"
+        mark("minister Tabarot’s statement of 4 December 2026 that France would vote in favour of authorising Tesla Assisted Driving at the 15 December TCMV meeting") +
+        ", and that Tesla could deploy the system in France only after a favourable vote, Commission authorisation and transmission to the Dutch authority. That was a stated intention, not a published ballot, and not national recognition.</p>" +
+        "<p>I ask you to say how France voted, if you can, and to support the Commission adopting and publishing the decision. I am not asking France to treat the committee vote as national recognition. " +
+        committeeVoteFact() +
+        "</p>" +
+        "<p>Please confirm how France voted, if you can, and whether you support the Commission adopting the decision.</p>"
       );
     }
     if (mode === "recognise") {
       return (
         "<p>I ask you to do two things. First, accept the Dutch provisional approval for use in " +
         mark(c.name) +
-        ", so that compatible Hardware 4 vehicles can use the approved EU build here. Second, instruct your representatives in the Technical Committee on Motor Vehicles to support Commission authorisation of the implementing act. A qualified majority needs 15 Member States and 65% of the EU population. The Commission’s draft agenda for 15 December 2026 lists Tesla Assisted Driving for further examination, with possible vote. A vote is possible, not guaranteed, and the agenda is a draft.</p>" +
+        ", so that compatible Hardware 4 vehicles can use the approved EU build here. Second, support the Commission in adopting and publishing the decision. " +
+        committeeVoteFact() +
+        "</p>" +
         "<p>Please tell me whether " +
         mark(c.name) +
-        " will recognise the Dutch file nationally, and how you will vote at TCMV.</p>"
+        " will recognise the Dutch file nationally, and how you voted, if you can.</p>"
       );
     }
     if (mode === "opposed") {
       return (
-        "<p>I am not asking you to recognise the current product as it stands. I ask you to take a <strong>public position</strong> on the Commission’s draft agenda for 15 December 2026, which lists Tesla Assisted Driving for further examination, with possible vote — a vote is possible, not guaranteed, and the agenda is a draft; a qualified majority needs 15 Member States and 65% of the EU population — and to say what would turn a no into a yes.</p>" +
+        "<p>I am not asking you to recognise the current product as it stands. The committee has now voted. " +
+        committeeVoteFact() +
+        " I ask you to say how you voted, if you can, and what would still stand in the way of the Commission adopting the decision.</p>" +
         "<p>Please tell me how " +
         mark(c.name) +
-        " will vote at TCMV.</p>"
+        " voted, if you can.</p>"
       );
     }
     return "";
@@ -541,7 +557,7 @@
         : '<p class="letter-note">No official homepage on file — search for ' +
           escapeHtml(c.authority) +
           ".</p>") +
-      '<p class="letter-meta">Subject: Tesla FSD Supervised — please take a public position on the TCMV vote</p>' +
+      '<p class="letter-meta">Subject: Tesla Assisted Driving — the 15 December TCMV vote and the Commission decision</p>' +
       '<div class="letter-body" id="letter-body">' +
       sharedOpening(c) +
       letterAsk(c, mode) +
