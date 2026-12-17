@@ -120,6 +120,7 @@
     $("#counter-pending .stat-value").textContent = notYet + " not yet";
     $("#counter-share .stat-value").textContent = "~" + share + "%";
     const asOf = formatAsOf(data.asOf);
+    const voteAsOf = formatAsOf((data.tcmvNext && data.tcmvNext.asOf) || data.asOf);
     const chip = $(".status-chip");
     if (chip) {
       chip.textContent = approved + " / " + total + " approved · as\u00a0of " + formatAsOfShort(data.asOf);
@@ -134,7 +135,7 @@
         "% of people · " +
         data.tcmvNext.label +
         " · as\u00a0of " +
-        asOf +
+        voteAsOf +
         ".";
     }
     const src = $(".status-source");
@@ -431,7 +432,7 @@
   }
 
   function committeeVoteFact() {
-    return "On 15 December 2026 the Technical Committee on Motor Vehicles voted on the draft Commission implementing decision authorising the Netherlands to grant EU type-approval for Tesla Assisted Driving. A European Commission spokesperson told Reuters that a qualified majority of member states voted in favour, and told AFP that a majority of member states approved the authorisation. Tesla Europe said rollout begins once the Commission publishes the approval. The Commission has not adopted or published the decision. The system is not approved EU-wide and is not in force. The vote breakdown is not public. National recognition remains twelve of 27 Member States.";
+    return "On 15 December 2026 the Technical Committee on Motor Vehicles voted on the draft Commission implementing decision authorising the Netherlands to grant EU type-approval for Tesla Assisted Driving. A European Commission spokesperson told Reuters that a qualified majority of member states voted in favour, and told AFP that a majority of member states approved the authorisation. Tesla Europe said rollout begins once the Commission publishes the approval. The Commission has not adopted or published the decision. The system is not approved EU-wide and is not in force. The Commission’s Comitology Register voting sheet (V120276/01) records 22 in favour, 0 against, 1 abstention and 4 not represented. National recognition remains twelve of 27 Member States.";
   }
 
   function letterAsk(c, mode) {
