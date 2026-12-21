@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-21",
   "euApproved": 12,
   "euTotal": 27,
   "euPopulationShareApproved": 0.286,
@@ -343,13 +343,13 @@
       "iso": "CH",
       "name": "Switzerland",
       "status": "non_eu",
-      "date": null,
+      "date": "2026-12-21",
       "authority": "FEDRO / ASTRA",
       "authorityUrl": "https://www.astra.admin.ch",
       "populationM": 9.0,
-      "blurb": "Applies R171 as a 1958 party; cannot accept the Dutch Article 39 file. Ride-alongs are not an approval. On 6 December 2026 ASTRA said Tesla has applied for a Swiss exemption and aims to take a position by the end of 2026.",
-      "sourceUrl": "https://www.teslers.it/16106/fsd-svizzera-tesla-assisted-driving-richiesta-ustra",
-      "sourceLabel": "Teslers.it"
+      "blurb": "Applies R171 as a 1958 Agreement party and cannot accept the Dutch Article 39 file. ASTRA confirmed in December that it was reviewing Tesla's Swiss application; on 21 December 2026 Tesla Europe announced rollout to Swiss owners (\"Local laws apply\"). ASTRA has not yet published its decision or conditions. Switzerland is outside the EU, so the EU count stays 12 of 27.",
+      "sourceUrl": "https://x.com/teslaeurope/status/2134954543490425252",
+      "sourceLabel": "Tesla Europe (21 Dec 2026)"
     },
     {
       "iso": "NO",
