@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "euApproved": 12,
   "euTotal": 27,
   "euPopulationShareApproved": 0.286,
@@ -347,9 +347,9 @@
       "authority": "FEDRO / ASTRA",
       "authorityUrl": "https://www.astra.admin.ch",
       "populationM": 9.0,
-      "blurb": "Applies R171 as a 1958 Agreement party and cannot accept the Dutch Article 39 file. ASTRA confirmed in December that it was reviewing Tesla's Swiss application; on 21 December 2026 Tesla Europe announced rollout to Swiss owners (\"Local laws apply\"). ASTRA has not yet published its decision or conditions. Switzerland is outside the EU, so the EU count stays 12 of 27.",
-      "sourceUrl": "https://x.com/teslaeurope/status/2134954543490425252",
-      "sourceLabel": "Tesla Europe (21 Dec 2026)"
+      "blurb": "Applies R171 as a 1958 Agreement party and cannot accept the Dutch Article 39 file. ASTRA spokesperson Thomas Rohrbach confirmed to Keystone-SDA on 21 December 2026 that ASTRA approved Tesla Assisted Driving for Switzerland; Tesla Europe announced the same day that rollout to Swiss owners has begun (\"Local laws apply\"). ASTRA has not yet published its decision text or conditions. Switzerland is outside the EU, so the EU count stays 12 of 27.",
+      "sourceUrl": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz",
+      "sourceLabel": "SRF / Keystone-SDA (21 Dec 2026)"
     },
     {
       "iso": "NO",
