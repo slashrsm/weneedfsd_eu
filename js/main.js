@@ -375,7 +375,7 @@
     }
     if (c.iso === "DE") {
       extra +=
-        '<a class="text-link" href="#faq-opposed">Germany’s 9 December statement</a>';
+        '<a class="text-link" href="#faq-opposed">Germany’s national approval and earlier statements</a>';
     }
     if (c.iso === "SE") {
       extra +=
