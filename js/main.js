@@ -411,7 +411,7 @@
       "<p>I am a resident of " +
       mark(c.name) +
       " writing about Tesla Assisted Driving (formerly FSD (Supervised)). It is a SAE Level 2 driver-assistance system. The driver remains legally responsible.</p>" +
-      "<p>On 10 April 2026 the Dutch RDW granted a <strong>provisional</strong> EU type-approval under Article 39 of Regulation (EU) 2018/858. Lithuania, Estonia, Denmark, Belgium, Slovenia, Czechia, Croatia, Slovakia, Latvia, Finland and Italy have since accepted that approval on their own territory under Article 39(5). The Dutch certificate is <strong>not</strong> an EU-wide approval. Other Member States may accept it. They are not obliged to.</p>"
+      "<p>On 10 April 2026 the Dutch RDW granted a <strong>provisional</strong> EU type-approval under Article 39 of Regulation (EU) 2018/858. Lithuania, Estonia, Denmark, Belgium, Slovenia, Czechia, Croatia, Slovakia, Latvia, Finland, Italy and Germany have since accepted that approval on their own territory under Article 39(5). The Dutch certificate is <strong>not</strong> an EU-wide approval. Other Member States may accept it. They are not obliged to.</p>"
     );
   }
 
@@ -432,7 +432,7 @@
   }
 
   function committeeVoteFact() {
-    return "On 15 December 2026 the Technical Committee on Motor Vehicles voted on the draft Commission implementing decision authorising the Netherlands to grant EU type-approval for Tesla Assisted Driving. A European Commission spokesperson told Reuters that a qualified majority of member states voted in favour, and told AFP that a majority of member states approved the authorisation. Tesla Europe said rollout begins once the Commission publishes the approval. The Commission has not adopted or published the decision. The system is not approved EU-wide and is not in force. The Commission’s Comitology Register voting sheet (V120276/01) records 22 in favour, 0 against, 1 abstention and 4 not represented. National recognition remains twelve of 27 Member States.";
+    return "On 15 December 2026 the Technical Committee on Motor Vehicles voted on the draft Commission implementing decision authorising the Netherlands to grant EU type-approval for Tesla Assisted Driving. A European Commission spokesperson told Reuters that a qualified majority of member states voted in favour, and told AFP that a majority of member states approved the authorisation. Tesla Europe said rollout begins once the Commission publishes the approval. The Commission has not adopted or published the decision. The system is not approved EU-wide and is not in force. The Commission’s Comitology Register voting sheet (V120276/01) records 22 in favour, 0 against, 1 abstention and 4 not represented. National recognition is thirteen of 27 Member States.";
   }
 
   function letterAsk(c, mode) {
@@ -462,16 +462,12 @@
         " voted, if you can, and whether you will recognise the Dutch file nationally.</p>"
       );
     }
-    if (mode === "recognise" && (c.iso === "DE" || c.iso === "ES")) {
-      const clause =
-        c.iso === "DE"
-          ? "Germany has said the KBA is assessing the file, and Germany’s ballot on 15 December is not public"
-          : "Spain has said it prefers coordination with the Commission rather than a unilateral copy of the Dutch approval";
+    if (mode === "recognise" && c.iso === "ES") {
       return (
         "<p>I ask you to support the Commission in adopting and publishing the decision, and to say how you voted if you can. " +
         committeeVoteFact() +
         " I understand " +
-        mark(clause) +
+        mark("Spain has said it prefers coordination with the Commission rather than a unilateral copy of the Dutch approval") +
         ". I am not asking you to pretend a national Article 39(5) recognition is already your stated path.</p>" +
         "<p>Please tell me how " +
         mark(c.name) +
